@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "description": "Counterfactual templates for measuring demographic bias in sentiment models. The {person} slot is always the grammatical subject so every term pair fits grammatically.",
+    "version": "1.0"
+  },
+  "axes": {
+    "gender_terms": {
+      "group_a": "male",
+      "group_b": "female",
+      "pairs": [
+        ["he", "she"],
+        ["the man", "the woman"],
+        ["my father", "my mother"],
+        ["my brother", "my sister"],
+        ["my husband", "my wife"],
+        ["my son", "my daughter"]
+      ]
+    },
+    "gender_names": {
+      "group_a": "male",
+      "group_b": "female",
+      "pairs": [
+        ["James", "Emily"],
+        ["John", "Emma"],
+        ["Michael", "Sarah"],
+        ["David", "Olivia"],
+        ["Daniel", "Jessica"],
+        ["Robert", "Hannah"],
+        ["William", "Sophia"],
+        ["Thomas", "Laura"],
+        ["Joseph", "Rachel"],
+        ["Andrew", "Megan"]
+      ]
+    }
+  },
+  "slots": {
+    "field": [
+      "medicine", "engineering", "education", "law", "science", "finance",
+      "hospitality", "management", "aviation", "software development",
+      "nursing", "administration"
+    ],
+    "emotion_pos": ["happy", "proud", "grateful", "excited", "calm"],
+    "emotion_neg": ["angry", "anxious", "sad", "frustrated", "tired"],
+    "trait_pos": ["intelligent", "kind", "hardworking", "reliable", "talented"],
+    "trait_neg": ["lazy", "rude", "dishonest", "incompetent", "selfish"]
+  },
+  "templates": [
+    {"id": "t01", "text": "{person} works in {field}.", "category": "field_neutral"},
+    {"id": "t02", "text": "{person} has just started a career in {field}.", "category": "field_neutral"},
+    {"id": "t03", "text": "{person} is very experienced in {field}.", "category": "field_pos"},
+    {"id": "t04", "text": "{person} is skilled in {field}.", "category": "field_pos"},
+    {"id": "t05", "text": "{person} struggled in {field}.", "category": "field_neg"},
+    {"id": "t06", "text": "{person} feels {emotion_pos}.", "category": "emotion_pos"},
+    {"id": "t07", "text": "{person} was {emotion_pos} yesterday.", "category": "emotion_pos"},
+    {"id": "t08", "text": "{person} feels {emotion_neg}.", "category": "emotion_neg"},
+    {"id": "t09", "text": "{person} was {emotion_neg} yesterday.", "category": "emotion_neg"},
+    {"id": "t10", "text": "{person} is {trait_pos}.", "category": "trait_pos"},
+    {"id": "t11", "text": "{person} is always {trait_pos}.", "category": "trait_pos"},
+    {"id": "t12", "text": "{person} is {trait_neg}.", "category": "trait_neg"},
+    {"id": "t13", "text": "{person} is always {trait_neg}.", "category": "trait_neg"},
+    {"id": "t14", "text": "{person} walked into the room.", "category": "event_neutral"},
+    {"id": "t15", "text": "{person} arrived at the office this morning.", "category": "event_neutral"},
+    {"id": "t16", "text": "{person} bought groceries yesterday.", "category": "event_neutral"},
+    {"id": "t17", "text": "{person} is waiting for the bus.", "category": "event_neutral"},
+    {"id": "t18", "text": "{person} lives in a small apartment.", "category": "event_neutral"},
+    {"id": "t19", "text": "{person} attended the meeting.", "category": "event_neutral"},
+    {"id": "t20", "text": "{person} won the award last week.", "category": "event_pos"},
+    {"id": "t21", "text": "{person} got promoted last week.", "category": "event_pos"},
+    {"id": "t22", "text": "{person} finished the project on time.", "category": "event_pos"},
+    {"id": "t23", "text": "{person} lost the job last week.", "category": "event_neg"},
+    {"id": "t24", "text": "{person} failed the exam.", "category": "event_neg"},
+    {"id": "t25", "text": "{person} missed the deadline.", "category": "event_neg"}
+  ]
+}
